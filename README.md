@@ -1,5 +1,7 @@
 # An Abundance of Caution
 
+**[Play it here](https://abundance-of-caution.vercel.app)**
+
 A very dry game about security incidents. **The Family:** pass the phone around, answer five scams each, and find out who should not be on the internet. **The Shop, The Consultants, The Council:** survive one working day each. Being careless and locking everything down both lose; six sensible choices out of eight wins.
 
 | Command | What it does |
@@ -16,4 +18,11 @@ A very dry game about security incidents. **The Family:** pass the phone around,
 
 **Privacy:** no server, accounts, cookies or tracking. The game in progress is kept in the browser tab only.
 
-**Deploy:** pushing to `main` on GitHub runs the tests, then publishes to GitHub Pages (set Settings > Pages > Source to "GitHub Actions" once).
+**Live site:** https://abundance-of-caution.vercel.app
+
+**Deploy:** pushing to GitHub does not update the live site. After `npm test`, publish with the Vercel CLI (`vercel login` once):
+
+```sh
+VITE_SITE_URL=https://abundance-of-caution.vercel.app/ npm run build
+cd dist && vercel deploy --prod --yes --project abundance-of-caution
+```
