@@ -1,0 +1,772 @@
+{
+ "training": [
+  "What is an email? An email is a letter that has not been printed yet.",
+  "Which of these is a password? (a) Password (b) A dog (c) Both",
+  "Please watch this 40-minute video. It has no sound.",
+  "Your session has timed out. Returning to slide 1.",
+  "Congratulations. Your certificate has been awarded to Kevin."
+ ],
+ "kevin": [
+  "Please remove me from this list.",
+  "Please stop replying all.",
+  "Who is Sandra and why is it her birthday?"
+ ],
+ "firms": {
+  "shop": {
+   "name": "The Shop",
+   "room": "shop_calm",
+   "chaos": "shop_chaos",
+   "role": "Assistant store manager",
+   "why": "You once fixed the printer, so you are now in charge of cyber security.",
+   "meter": "Queue",
+   "words": [
+    "A few people",
+    "A crowd",
+    "Around the block",
+    "Its own postcode"
+   ],
+   "scenes": [
+    {
+     "time": "9:02am",
+     "face": "ceo",
+     "from": "Your Chief Executive (real)",
+     "subject": "Quick favour",
+     "body": "I am in a meeting and cannot talk. Please buy 40 gift cards and send me the codes. This is normal.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Phone the Chief Executive",
+       "outcome": "They did not send it. They ask how you got this number. You are reminded to use the correct channel."
+      },
+      {
+       "kind": "lax",
+       "text": "Buy the gift cards. It is what leaders do.",
+       "outcome": "The codes were received. The Chief Executive is on annual leave and has no meetings.",
+       "damage": 20000
+      },
+      {
+       "kind": "strict",
+       "text": "Ban gift cards",
+       "outcome": "Gift cards were a third of sales. Customers are now asked to give the gift of thoughts.",
+       "rule": "Gift cards are banned. Please be less generous."
+      }
+     ],
+     "tip": "If the boss emails for gift cards, call them on a number you already have."
+    },
+    {
+     "time": "9:40am",
+     "face": "it",
+     "from": "Head Office IT",
+     "subject": "Your password has changed",
+     "body": "All 400 staff share one login. It has a new password. Please let everyone know in an appropriate way.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Ask for everyone to have their own login",
+       "outcome": "Approved, after a long silence. It takes all morning. The queue has formed a committee."
+      },
+      {
+       "kind": "lax",
+       "text": "Announce it over the PA",
+       "outcome": "Everyone has it now. A customer compliments its strength.",
+       "damage": 1400000
+      },
+      {
+       "kind": "strict",
+       "text": "Change it every hour. Make it 24 characters.",
+       "outcome": "It is on a Post-it at the register. The Post-it has been laminated.",
+       "rule": "Passwords expire hourly. So will this notice."
+      }
+     ],
+     "tip": "One person, one login. If everyone shares it, nobody can tell who used it."
+    },
+    {
+     "time": "10:30am",
+     "face": "kevin",
+     "from": "Kevin",
+     "subject": "Found this in the car park",
+     "body": "It’s a USB stick. The label says “REDUNDANCIES 2027”. Shall I pop it in?",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Give it to IT without plugging it in",
+       "outcome": "IT say thank you. They ask you to log a ticket confirming that they said it."
+      },
+      {
+       "kind": "lax",
+       "text": "Pop it in. People deserve to know.",
+       "outcome": "It was not about redundancies. It is now about redundancies.",
+       "damage": 6500000
+      },
+      {
+       "kind": "strict",
+       "text": "Glue every USB port shut",
+       "outcome": "The tills, scanners and label printer also used USB. Items are now priced by feel.",
+       "rule": "Prices are by feel until further notice."
+      }
+     ],
+     "tip": "Never plug in a USB stick you found. Being tempted is how it works."
+    },
+    {
+     "time": "11:45am",
+     "face": "clerk",
+     "from": "Payroll Team",
+     "subject": "Your Christmas bonus",
+     "body": "Congratulations! Click here and enter your details to claim your $650 bonus.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Report it and ask Payroll in person",
+       "outcome": "It was a test. You passed. The real bonus email arrives and everyone reports it. Bonuses are cancelled due to low engagement."
+      },
+      {
+       "kind": "lax",
+       "text": "Claim it. You’ve earned it.",
+       "outcome": "This was not the phishing test. The phishing test is next week.",
+       "damage": 3100000
+      },
+      {
+       "kind": "strict",
+       "text": "Block every email that mentions money",
+       "outcome": "Invoices have stopped. So has payroll. Nobody has been told, as that was also an email.",
+       "rule": "Do not mention money. Payroll has not."
+      }
+     ],
+     "tip": "Good news that needs your login is worth checking in person first."
+    },
+    {
+     "time": "1:30pm",
+     "face": "deb",
+     "from": "Your Cushion Supplier",
+     "subject": "We have new bank details",
+     "body": "Hi lovely! Please pay this month’s invoice into our new account. Thanks heaps.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Ring the number on their last invoice",
+       "outcome": "They have not changed banks since 1994. You talk for 25 minutes, mostly about a knee."
+      },
+      {
+       "kind": "lax",
+       "text": "Update it. They said thanks heaps.",
+       "outcome": "The real supplier rings about the unpaid invoice. They do not say thanks heaps.",
+       "damage": 9800000
+      },
+      {
+       "kind": "strict",
+       "text": "Stop paying all suppliers",
+       "outcome": "No cushions arrive. The store is now a large beige room.",
+       "rule": "Suppliers will be thanked instead of paid."
+      }
+     ],
+     "tip": "New bank details? Ring a number you already had, not the one in the email."
+    },
+    {
+     "time": "2:15pm",
+     "face": "associate",
+     "from": "Legal",
+     "subject": "A small number of customers",
+     "body": "A company you have never heard of has all of our customers’ details. It has now shared them. Please draft something.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Tell customers plainly what was taken",
+       "outcome": "Legal makes 14 edits to the word “sorry”. It goes out anyway. People are oddly nice about it."
+      },
+      {
+       "kind": "lax",
+       "text": "Say “a small number” were affected",
+       "outcome": "By 3pm it is “a number”. By 4pm the statement just says “We”.",
+       "damage": 8600000
+      },
+      {
+       "kind": "strict",
+       "text": "Delete the loyalty program",
+       "outcome": "Customers have been asked to forget their points. And, if possible, the store.",
+       "rule": "Loyalty is no longer rewarded."
+      }
+     ],
+     "tip": "Suppliers hold your data too. Ask what they have, and why they need it."
+    },
+    {
+     "time": "3:20pm",
+     "face": "it",
+     "from": "The Till",
+     "subject": "Update available",
+     "body": "Restart now? You have chosen “Remind me tomorrow” 211 times.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Update one till now, the rest after closing",
+       "outcome": "It works. Nobody notices. You are asked what you did all afternoon."
+      },
+      {
+       "kind": "lax",
+       "text": "Remind me tomorrow",
+       "outcome": "Hackers have altered the sales figures. They are now more accurate.",
+       "damage": 7400000
+      },
+      {
+       "kind": "strict",
+       "text": "Update everything. Now. All at once.",
+       "outcome": "All 14 tills are at 3%. Sales are being recorded on the back of cushions.",
+       "rule": "Do not sell the cushions with writing on them."
+      }
+     ],
+     "tip": "Updates fix holes that criminals already know about. Do them soon, just not all at once."
+    },
+    {
+     "time": "4:47pm",
+     "face": "hivis",
+     "from": "A man in hi-vis",
+     "subject": "Here for the Wi-Fi",
+     "body": "G’day. Here to fix the Wi-Fi. Just need the server room. I’ve got a lanyard.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Ask him to wait while you check with IT",
+       "outcome": "IT has not heard of him. He remembers another appointment. The Wi-Fi remains bad."
+      },
+      {
+       "kind": "lax",
+       "text": "Let him in. He has a lanyard.",
+       "outcome": "The Wi-Fi is not fixed. The server room is now just a room.",
+       "damage": 4400000
+      },
+      {
+       "kind": "strict",
+       "text": "Lock the doors. Nobody in, nobody out.",
+       "outcome": "You have locked in nine customers and a delivery driver. They have elected a leader.",
+       "rule": "Doors now need a password. Remain where you are."
+      }
+     ],
+     "tip": "Hi-vis is not ID. It’s polite to check, and real tradies are used to it."
+    }
+   ],
+   "endings": {
+    "breached": {
+     "title": "Interim Chief Scapegoat Officer",
+     "line": "This is not a pay rise.",
+     "statement": "“We”",
+     "art": "goat"
+    },
+    "locked": {
+     "title": "Head of Nothing Gets Sold",
+     "line": "The store is completely secure. It is also closed.",
+     "statement": "“Please leave”",
+     "art": "padlock"
+    },
+    "nothing": {
+     "title": "Surplus to Requirements",
+     "line": "Officially, nothing happened. Because nothing happened, your role has been identified as a potential saving.",
+     "statement": "None needed",
+     "art": "trophy"
+    }
+   }
+  },
+  "consult": {
+   "name": "The Consultants",
+   "room": "consultants",
+   "chaos": "consult_chaos",
+   "role": "Associate, Transformation",
+   "why": "You put the word “cyber” on a slide. It was noticed.",
+   "meter": "Billable hours",
+   "words": [
+    "Reasonable",
+    "Generous",
+    "Disputed",
+    "Fictional"
+   ],
+   "scenes": [
+    {
+     "time": "9:02am",
+     "face": "partner",
+     "from": "A Senior Partner",
+     "subject": "Not urgent",
+     "body": "I have clicked a link. I would like it known that I did not click the link.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Report it, with his name on it",
+       "outcome": "It’s fixed in ten minutes. He is appointed to lead the review."
+      },
+      {
+       "kind": "lax",
+       "text": "Say nothing. He is a partner.",
+       "outcome": "He clicks it again, to show you what he did not do.",
+       "damage": 3200000
+      },
+      {
+       "kind": "strict",
+       "text": "Block links for everyone",
+       "outcome": "Partners are exempt. Only partners were clicking them.",
+       "rule": "Links are now decorative."
+      }
+     ],
+     "tip": "Report a bad click straight away. The first ten minutes matter most, and it shouldn’t be embarrassing."
+    },
+    {
+     "time": "9:45am",
+     "face": "mum",
+     "from": "The Client",
+     "subject": "Send to my personal email",
+     "body": "Hi, my work email is being difficult. Can you send the full strategy to this address instead?",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Ring the client to check",
+       "outcome": "It wasn’t them. The call takes six minutes. You bill for fifteen."
+      },
+      {
+       "kind": "lax",
+       "text": "Send it. The client is always right.",
+       "outcome": "That was not the client. A competitor says the strategy was “quite good”.",
+       "damage": 5400000
+      },
+      {
+       "kind": "strict",
+       "text": "Encrypt it twice. Post the password.",
+       "outcome": "The client opens it in March. It was a strategy for February.",
+       "rule": "Passwords will be sent by post. Allow 6 to 8 weeks."
+      }
+     ],
+     "tip": "If someone asks for files at a new address, check with them another way first."
+    },
+    {
+     "time": "10:40am",
+     "face": "associate",
+     "from": "Meeting Bot",
+     "subject": "“Brian’s Notetaker” has joined",
+     "body": "A note-taking bot is in your confidential meeting. Nobody on the call knows a Brian.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Remove it and ask who invited it",
+       "outcome": "Nobody did. The meeting starts again from the beginning. Someone says “siloed”."
+      },
+      {
+       "kind": "lax",
+       "text": "Let it stay. It’s taking minutes.",
+       "outcome": "The minutes are excellent. They are also on the internet.",
+       "damage": 4100000
+      },
+      {
+       "kind": "strict",
+       "text": "Ban all meetings",
+       "outcome": "Productivity doubles. This is logged as a second incident.",
+       "rule": "Meetings are suspended. A meeting will be held to discuss this."
+      }
+     ],
+     "tip": "Check who is on the call, including the ones that aren’t people."
+    },
+    {
+     "time": "11:50am",
+     "face": "it",
+     "from": "Your Phone",
+     "subject": "Approve sign-in?",
+     "body": "Someone is signing in as you, from a city you are not in. This is request number 37.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Deny it and change your password",
+       "outcome": "The new password contains an unapproved character. For security reasons, they cannot say which."
+      },
+      {
+       "kind": "lax",
+       "text": "Approve it to make it stop",
+       "outcome": "It stops. So does everything else.",
+       "damage": 7700000
+      },
+      {
+       "kind": "strict",
+       "text": "Require approval for every single click",
+       "outcome": "You have approved 412 things today. One was a stapler.",
+       "rule": "Please approve this notice to continue reading it."
+      }
+     ],
+     "tip": "A sign-in request you didn’t start means someone has your password. Deny it, then change it."
+    },
+    {
+     "time": "1:15pm",
+     "face": "partner",
+     "from": "A Senior Partner",
+     "subject": "Printed for comment",
+     "body": "I have printed that suspicious email and put it on every desk for comment. It has one of those square codes on it.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Bin them and warn everyone",
+       "outcome": "Your warning is described as “a bit blunt”. Nobody scans the code."
+      },
+      {
+       "kind": "lax",
+       "text": "Scan the code to see what it does",
+       "outcome": "It does it.",
+       "damage": 3900000
+      },
+      {
+       "kind": "strict",
+       "text": "Send all printing to a committee",
+       "outcome": "The committee’s approval must be printed. The committee is considering this.",
+       "rule": "Printing needs a form. The form needs printing."
+      }
+     ],
+     "tip": "A QR code is just a link you can’t read. Don’t scan one you weren’t expecting."
+    },
+    {
+     "time": "2:15pm",
+     "face": "associate",
+     "from": "A Graduate",
+     "subject": "Made it punchier!",
+     "body": "I put the client’s confidential numbers into a free AI website I found. The slides are SO much better.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Tell the client today, and stop using it",
+       "outcome": "The client is calm. They did the same thing on Monday."
+      },
+      {
+       "kind": "lax",
+       "text": "Keep it. It is punchier.",
+       "outcome": "It is. It has also been very helpful to everyone else who uses that website.",
+       "damage": 6200000
+      },
+      {
+       "kind": "strict",
+       "text": "Ban computers from writing",
+       "outcome": "Proposals are now handwritten. One has a coffee ring on it, and wins.",
+       "rule": "All thinking must be done by hand."
+      }
+     ],
+     "tip": "Don’t paste private work into tools your company hasn’t approved. You can’t take it back."
+    },
+    {
+     "time": "3:30pm",
+     "face": "it",
+     "from": "IT (Outsourced)",
+     "subject": "Regarding Gavin",
+     "body": "Gavin left in 2023. His login was used at 3am today. He has been very productive.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Switch off Gavin. Look for more Gavins.",
+       "outcome": "There are 61 other Gavins. One of them is a meeting room."
+      },
+      {
+       "kind": "lax",
+       "text": "Leave it. Gavin may come back.",
+       "outcome": "“Gavin” has downloaded everything. The real Gavin has a café now.",
+       "damage": 5800000
+      },
+      {
+       "kind": "strict",
+       "text": "Delete every account and start again",
+       "outcome": "The firm no longer has any staff. Billing is unaffected.",
+       "rule": "You do not currently work here. Please continue."
+      }
+     ],
+     "tip": "When someone leaves, their login should leave the same day."
+    },
+    {
+     "time": "4:47pm",
+     "face": "reporter",
+     "from": "Unknown Sender",
+     "subject": "We have your files",
+     "body": "Pay within 24 hours or we publish everything. Kind regards.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Call the incident team and use the backups",
+       "outcome": "The backups work. Someone tested them once, in 2022, by accident."
+      },
+      {
+       "kind": "lax",
+       "text": "Pay quickly and never speak of it",
+       "outcome": "They send a tax invoice. They will be back next quarter as a repeat client.",
+       "damage": 11000000
+      },
+      {
+       "kind": "strict",
+       "text": "Turn everything off. Forever.",
+       "outcome": "The firm bills itself for the incident. It then disputes the invoice.",
+       "rule": "The firm is closed for transformation."
+      }
+     ],
+     "tip": "Paying doesn’t guarantee you get anything back. Backups you have actually tested do more good."
+    }
+   ],
+   "endings": {
+    "breached": {
+     "title": "Partner, Lessons Learned",
+     "line": "There were many lessons. You were most of them.",
+     "statement": "“Going forward”",
+     "art": "goat"
+    },
+    "locked": {
+     "title": "Global Director of No",
+     "line": "Nobody can open a file. Clients describe this as “consistent”.",
+     "statement": "“Per our policy”",
+     "art": "padlock"
+    },
+    "nothing": {
+     "title": "Surplus to Requirements",
+     "line": "Officially, nothing happened. Because nothing happened, your role has been identified as a potential saving.",
+     "statement": "None needed",
+     "art": "trophy"
+    }
+   }
+  },
+  "council": {
+   "name": "The Council",
+   "room": "council",
+   "chaos": "council_chaos",
+   "role": "Customer service officer",
+   "why": "Everyone qualified is on leave until February.",
+   "meter": "Residents",
+   "words": [
+    "Patient",
+    "Writing letters",
+    "Holding signs",
+    "Running the town"
+   ],
+   "scenes": [
+    {
+     "time": "9:02am",
+     "face": "officer",
+     "from": "Facilities",
+     "subject": "Quick question",
+     "body": "Someone has turned off the old computer labelled “DO NOT TURN OFF”. Is that bad?",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Ring Graham. Write down what he says.",
+       "outcome": "Graham retired in 2009. He has been expecting your call."
+      },
+      {
+       "kind": "lax",
+       "text": "Turn it back on and tell nobody",
+       "outcome": "It asks for a floppy disk. It turns out it ran the bins, the pool and the council.",
+       "damage": 2600000
+      },
+      {
+       "kind": "strict",
+       "text": "Label everything “DO NOT TURN OFF”",
+       "outcome": "The kettle has been on for two hours. Nobody has the authority.",
+       "rule": "Do not turn anything off, including this notice."
+      }
+     ],
+     "tip": "If only one person knows how something works, write it down before they retire."
+    },
+    {
+     "time": "9:50am",
+     "face": "pop",
+     "from": "A Resident",
+     "subject": "My rates",
+     "body": "I got your email. I’ve bought the gift cards to pay my rates. Do I drop them off or read you the numbers?",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Put a warning up at the front desk",
+       "outcome": "The website needs three approvals. You use a marker and a sheet of paper. It works."
+      },
+      {
+       "kind": "lax",
+       "text": "Say it’s probably fine",
+       "outcome": "Forty residents have now paid by gift card. Some of the cards are for the pool.",
+       "damage": 1900000
+      },
+      {
+       "kind": "strict",
+       "text": "Stop all contact with residents",
+       "outcome": "Complaints fall to zero. This is reported as a success.",
+       "rule": "Residents may write to us. We will not know."
+      }
+     ],
+     "tip": "No council, bank or tax office takes gift cards. Anyone asking for them is a scammer."
+    },
+    {
+     "time": "10:45am",
+     "face": "officer",
+     "from": "Records",
+     "subject": "Oops",
+     "body": "I emailed the dog register to the whole shire. It has everyone’s home address on it. And their dogs.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Report it to the privacy officer",
+       "outcome": "That is also you. You thank yourself for coming forward, then ring 212 dog owners."
+      },
+      {
+       "kind": "lax",
+       "text": "Recall the email",
+       "outcome": "Everyone who had not opened it has now opened it.",
+       "damage": 3300000
+      },
+      {
+       "kind": "strict",
+       "text": "Ban attachments. And dogs.",
+       "outcome": "The dogs were not consulted. They are at the front desk.",
+       "rule": "Dogs must be described in writing."
+      }
+     ],
+     "tip": "Sent something to the wrong people? Say so quickly. Recalling it mostly draws attention."
+    },
+    {
+     "time": "11:55am",
+     "face": "associate",
+     "from": "Governance",
+     "subject": "Regarding the plan",
+     "body": "You cannot use the incident response plan. It is not a plan. It is a framework.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Use the old one-page checklist",
+       "outcome": "It is from 2016 and has a clip-art padlock on it. Every step works. Governance asks where you got it."
+      },
+      {
+       "kind": "lax",
+       "text": "Make it up as you go",
+       "outcome": "You make an announcement. It contradicts the other announcement, which was also yours.",
+       "damage": 4700000
+      },
+      {
+       "kind": "strict",
+       "text": "Form a working group",
+       "outcome": "43 people join. One is a resident who has been on hold since Tuesday.",
+       "rule": "The working group has formed a working group."
+      }
+     ],
+     "tip": "A one-page plan people can find beats a long one they can’t. Keep a printed copy."
+    },
+    {
+     "time": "1:20pm",
+     "face": "hivis",
+     "from": "Pool Software Guy",
+     "subject": "Need to get in",
+     "body": "Can you leave the remote access on permanently? Password’s “council”. Makes my life easier.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Give him one hour, with his own login",
+       "outcome": "He fixes it in nine minutes. He says nobody has ever asked before."
+      },
+      {
+       "kind": "lax",
+       "text": "Sure. It’s only the pool.",
+       "outcome": "The pool was connected to the parking meters, the library and the Mayor.",
+       "damage": 6800000
+      },
+      {
+       "kind": "strict",
+       "text": "Cut off every supplier",
+       "outcome": "The pool is now technically a pond. It has a duck.",
+       "rule": "The pond is closed for cleaning."
+      }
+     ],
+     "tip": "Give suppliers access only when they need it, and only to what they need."
+    },
+    {
+     "time": "2:15pm",
+     "face": "mayor",
+     "from": "The Mayor",
+     "subject": "My password",
+     "body": "I would like my password to be “Mayor1” so I can remember it. I have told several people already.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Set up a password manager with the Mayor",
+       "outcome": "It takes 90 minutes. The Mayor tells everyone they invented it."
+      },
+      {
+       "kind": "lax",
+       "text": "Allow it. It’s the Mayor.",
+       "outcome": "The Mayor’s account has announced free parking forever. It’s the most popular policy in a decade.",
+       "damage": 5100000
+      },
+      {
+       "kind": "strict",
+       "text": "Give the Mayor a 40-character password",
+       "outcome": "The Mayor reads it aloud to the chamber. It is now in the minutes.",
+       "rule": "The Mayor’s password is confidential. See minutes, page 4."
+      }
+     ],
+     "tip": "A password manager remembers them all, so you don’t need “Mayor1”."
+    },
+    {
+     "time": "3:25pm",
+     "face": "it",
+     "from": "IT (Tuesdays only)",
+     "subject": "Two Wi-Fis",
+     "body": "The free public Wi-Fi and the staff Wi-Fi are the same Wi-Fi. They always have been. Anyway, I finish at 3:30.",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Split them into two networks",
+       "outcome": "It is dull and takes all afternoon. The library is thanked for it."
+      },
+      {
+       "kind": "lax",
+       "text": "Rename it “STAFF ONLY”",
+       "outcome": "Teenagers respected this for four minutes.",
+       "damage": 5600000
+      },
+      {
+       "kind": "strict",
+       "text": "Turn off Wi-Fi across the whole shire",
+       "outcome": "Residents have gone outside. There have been eleven complaints about it.",
+       "rule": "The internet is closed. Please go outside."
+      }
+     ],
+     "tip": "Keep guests and important systems on separate networks. This works at home too."
+    },
+    {
+     "time": "4:47pm",
+     "face": "reporter",
+     "from": "The 6pm News",
+     "subject": "Just a quick comment?",
+     "body": "Can you confirm there has been an incident? We are live in two minutes. Is that computer on fire?",
+     "choices": [
+      {
+       "kind": "safe",
+       "text": "Say what happened and what to do",
+       "outcome": "It takes 30 seconds. It is clear and helpful. You are asked not to do it again."
+      },
+      {
+       "kind": "lax",
+       "text": "Say “no comment” and hide",
+       "outcome": "The footage shows you behind a pot plant. It runs twice.",
+       "damage": 3700000
+      },
+      {
+       "kind": "strict",
+       "text": "Release a 40-page statement",
+       "outcome": "The word “hacked” is on page 38. The town is now run from a Facebook group, and it’s going well.",
+       "rule": "For more information, see less information."
+      }
+     ],
+     "tip": "Say what happened, who it affects and what to do next. People forgive honesty faster than silence."
+    }
+   ],
+   "endings": {
+    "breached": {
+     "title": "Acting Everything",
+     "line": "You now hold eleven roles. None are funded.",
+     "statement": "“Bins”",
+     "art": "goat"
+    },
+    "locked": {
+     "title": "Custodian of the Locked Door",
+     "line": "No one can get in. This includes the council.",
+     "statement": "“Closed for security”",
+     "art": "padlock"
+    },
+    "nothing": {
+     "title": "Surplus to Requirements",
+     "line": "Officially, nothing happened. Because nothing happened, your role has been identified as a potential saving.",
+     "statement": "None needed",
+     "art": "trophy"
+    }
+   }
+  }
+ }
+}

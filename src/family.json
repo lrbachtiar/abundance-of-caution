@@ -1,0 +1,66 @@
+{
+  "startingSavings": 14200,
+  "scams": [
+    {
+      "id": "newphone",
+      "kind": "text",
+      "from": "Unknown number",
+      "message": "Hi {parent}, I dropped my phone in the toilet. This is my new number. Can you pay a bill for me? It’s $2,480. Love you x",
+      "choices": [
+        { "text": "Pay it. Poor love.", "cost": 2480, "outcome": "Your child rings about dinner. Their phone is fine. It has never been in a toilet." },
+        { "text": "Ask which child this is", "cost": 0, "outcome": "“Your favourite.” All of your children are now under suspicion." },
+        { "text": "Ring their old number", "safe": true, "cost": 0, "outcome": "They answer. They are annoyed you rang instead of texting." }
+      ],
+      "tip": "A new number that needs money is a scam until you have heard their voice on the old one."
+    },
+    {
+      "id": "parcel",
+      "kind": "text",
+      "from": "Parcel Delivery Team",
+      "message": "Your parcel is being held. Pay $1.99 to release it: parcelheld.example",
+      "choices": [
+        { "text": "Pay it. It’s only $1.99.", "cost": 3900, "outcome": "They now have your card number. They have put a deposit on a jet ski." },
+        { "text": "Reply “what parcel”", "cost": 0, "outcome": "They now know someone reads this number. You receive nine more parcels." },
+        { "text": "Check the delivery company’s own app", "safe": true, "cost": 0, "outcome": "There is no parcel. There is only regret about the air fryer." }
+      ],
+      "tip": "Don’t pay from a link in a text. Open the company’s app, or type in its website yourself."
+    },
+    {
+      "id": "bank",
+      "kind": "call",
+      "from": "Your Bank (Security)",
+      "message": "There is a problem with your account. For your protection, please move your money to a safe account we have set up for you.",
+      "choices": [
+        { "text": "Move the money", "cost": 5100, "outcome": "It is very safe. You will never see it again." },
+        { "text": "Ask them to prove it", "cost": 0, "outcome": "They know your name and address. So does the pizza shop." },
+        { "text": "Hang up. Ring the number on your card.", "safe": true, "cost": 0, "sound": "hold", "outcome": "You are on hold for 40 minutes. This is how you know it is the real bank." }
+      ],
+      "tip": "Your bank will never ask you to move money to keep it safe. It’s fine to hang up on them."
+    },
+    {
+      "id": "popup",
+      "kind": "popup",
+      "from": "Security warning",
+      "message": "YOUR COMPUTER HAS 47 VIRUSES. Do not turn it off. Call this number now.",
+      "choices": [
+        { "text": "Call the number", "cost": 1200, "outcome": "A lovely man called Steve now controls your mouse." },
+        { "text": "Click the X very hard", "cost": 0, "outcome": "There are now 48 viruses." },
+        { "text": "Turn it off. Ring someone you trust.", "safe": true, "cost": 0, "outcome": "{helper} says to turn it off and on again. This will be mentioned every Christmas." }
+      ],
+      "tip": "Real virus warnings don’t give you a phone number. If one does, it’s the scam."
+    },
+    {
+      "id": "video",
+      "kind": "video",
+      "from": "Your {kid}",
+      "message": "It’s me! I’m in trouble overseas and I need money right now. Please don’t tell anyone.",
+      "note": "It looks and sounds just like him.",
+      "choices": [
+        { "text": "Send it straight away", "cost": 1500, "outcome": "Your {kid} walks in from the kitchen, eating a sandwich." },
+        { "text": "Ask what he had for Christmas lunch", "cost": 0, "outcome": "“Food.” Technically correct." },
+        { "text": "Ask for the family code word", "safe": true, "cost": 0, "outcome": "The call drops. Your {kid}, in the kitchen, has also forgotten the code word." }
+      ],
+      "tip": "Faces and voices can be faked. A family code word can’t be, as long as you keep it to yourselves."
+    }
+  ]
+}
