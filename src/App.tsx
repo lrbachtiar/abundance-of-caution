@@ -49,8 +49,10 @@ function Home({ send, go }: P & { go: (id: FirmId) => void }) {
   const jobs: [string, string, FirmId, string][] = [['The Shop', 'shop_calm', 'shop', '400 staff. One login.'], ['The Consultants', 'consultants', 'consult', 'Billable at all times.'], ['The Council', 'council', 'council', 'You are number 412.']]
   return <>
     <div className="hero">
+      <div className="stage">
       <img className="bg" src={art.hero_bg} alt="An office worker slips behind a wet floor sign reading: Caution, incident in progress. A colleague keeps working." />
       {['blink', 'man', 'mug', 'papers'].map((n) => <img key={n} className={`layer ${n}`} src={art[`hero_${n}`]} alt="" />)}
+      </div>
       <h1 tabIndex={-1}>An Abundance of Caution</h1>
     </div>
     <div className="pad">
@@ -61,7 +63,7 @@ function Home({ send, go }: P & { go: (id: FirmId) => void }) {
       </button>
       <h2>Or survive a day at work</h2>
       <div className="soon">{jobs.map(([n, a, c, line]) => <button key={n} className={`tile ${c}`} onClick={() => go(c)}><img src={art[a]} alt="" /><strong>{n}</strong><small>{line}</small></button>)}</div>
-      <p className="fine">No sign-up and no tracking. Nothing you do here leaves this phone.</p>
+      <p className="fine">No sign-up and no tracking. Nothing you do here leaves this device.</p>
     </div>
   </>
 }
